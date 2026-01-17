@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.sqlite3
+
+# Virtualenv
+.venv/
+venv/
+
+# Poetry
+poetry.lock
+
+# Streamlit / cache
+.streamlit/
+
+# Áudios gravados
+record_audio/
+response_audio/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema
+.DS_Store
+Thumbs.db
